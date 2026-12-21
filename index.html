@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VetAI Forge | B2B Outbound & AI Audits for Animal Health & AgTech</title>
+  <meta name="description" content="VetAI Forge helps veterinary diagnostics, vet healthtech, animal-health biotech/pharma, and precision livestock/AgTech companies build predictable B2B pipeline and non-clinical AI systems. Founded by Dr. Bernard Sunday (DVM, M.Sc., AI Engineer)." />
+  <meta name="keywords" content="veterinary B2B lead generation, animal health outbound acquisition, vet diagnostics pipeline, AgTech B2B outbound, veterinary AI audit, Dr Bernard Sunday, VetAI Forge, One Health AI" />
+  <meta name="author" content="Dr. Bernard Nwabueze Sunday, DVM, M.Sc." />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:title" content="VetAI Forge | B2B Outbound & AI Systems for Animal Health" />
+  <meta property="og:description" content="Veterinarian-led B2B outbound acquisition and non-clinical AI audits for vet diagnostics, healthtech, biotech/pharma, and AgTech companies." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vetaiforge-site.pages.dev" />
+
+  <!-- JSON-LD Structured Data for Google SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "VetAI Forge",
+        "url": "https://vetaiforge-site.pages.dev",
+        "description": "Done-for-you B2B outbound acquisition and non-clinical AI audits for veterinary diagnostics, vet healthtech, animal-health biotech/pharma, and precision livestock/AgTech companies.",
+        "founder": {
+          "@type": "Person",
+          "name": "Dr. Bernard Nwabueze Sunday",
+          "jobTitle": "Founder, VetAI Forge | Lecturer II & AI Engineer | Director, Benjuli Hotels Nigeria Limited",
+          "alumniOf": "University of Nigeria, Nsukka",
+          "sameAs": [
+            "https://www.linkedin.com/in/bernard-sunday-nwabueze-3289b046/",
+            "https://github.com/Dr-Bernard",
+            "https://scholar.google.com/citations?user=aulJJ6AAAAAJ&hl=en",
+            "https://web.facebook.com/nwankwo.sunday/"
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Where are you based?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nigeria (West Africa Time, UTC+1). I work remotely as a solo operator and schedule calls inside your US, UK, Canadian, Australian, or New Zealand working hours."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you have outbound case studies?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not yet for outbound; I am onboarding my first founding clients now, which is why the 30-day pilot is small and fixed at $500 upfront. What you can inspect today is my veterinary and academic background, built AI products, and a custom 10-account sample list for your company."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you use AI in your outreach?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "I use AI for research and first drafts and I review everything before it is sent. Every campaign is human-approved with plain-text deliverability practices."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer clinical veterinary advice to international clients?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. My clinical veterinary license is Nigeria-only. Foreign clients receive strictly non-clinical services: B2B outbound acquisition, consulting, software, automation, and AI audits."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --primary: #0f4c5c;
+      --primary-hover: #0a3642;
+      --accent: #e0f2fe;
+      --border: #e2e8f0;
+      --radius: 10px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+    /* Navigation */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 0;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.25rem;
+      color: var(--primary);
+      letter-spacing: -0.02em;
+    }
+    .nav-links { display: flex; gap: 20px; align-items: center; font-size: 0.95rem; font-weight: 500; }
+    .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: #ffffff;
+      padding: 10px 20px;
+      border-radius: 7px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background 0.15s ease;
+    }
+    .btn:hover { background: var(--primary-hover); text-decoration: none; }
+    .btn-outline {
+      background: transparent;
+      color: var(--primary);
+      border: 1.5px solid var(--primary);
+    }
+    .btn-outline:hover { background: var(--accent); }
+
+    /* Hero */
+    .hero {
+      padding: 72px 0 60px;
+      background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+      border-bottom: 1px solid var(--border);
+    }
+    .eyebrow {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--primary);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      max-width: 820px;
+      margin-bottom: 18px;
+    }
+    .hero p {
+      font-size: 1.12rem;
+      color: var(--muted);
+      max-width: 720px;
+      margin-bottom: 28px;
+    }
+    .cta-row { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+
+    /* Sections */
+    section { padding: 64px 0; border-bottom: 1px solid var(--border); }
+    section h2 {
+      font-size: 1.75rem;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+    .section-sub { color: var(--muted); max-width: 700px; margin-bottom: 32px; }
+
+    /* Grid & Cards */
+    .grid { display: grid; gap: 20px; }
+    .grid-2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+    .grid-3 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+    .card h3 { font-size: 1.1rem; margin-bottom: 8px; color: var(--primary); }
+    .card p, .card li { font-size: 0.96rem; color: var(--muted); }
+    .card ul { padding-left: 18px; margin-top: 8px; }
+    .card li { margin-bottom: 6px; }
+    .price { font-size: 1.7rem; font-weight: 800; color: var(--ink); margin: 10px 0 6px; }
+    .tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: #f1f5f9;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    /* FAQ */
+    details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 22px;
+      margin-bottom: 12px;
+    }
+    summary {
+      font-weight: 600;
+      cursor: pointer;
+      color: var(--ink);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    summary::after { content: "+"; font-size: 1.2rem; color: var(--primary); }
+    details[open] summary::after { content: "−"; }
+    details p { margin-top: 12px; color: var(--muted); font-size: 0.96rem; }
+
+    /* Links bar */
+    .social-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .social-pill {
+      display: inline-block;
+      padding: 8px 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--primary);
+    }
+    .social-pill:hover { background: var(--accent); text-decoration: none; }
+
+    /* Footer */
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      padding: 48px 0;
+      font-size: 0.92rem;
+    }
+    footer a { color: #7dd3fc; }
+    .footer-grid { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .footer-legal {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid #334155;
+      font-size: 0.85rem;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <div class="brand">VetAI Forge</div>
+      <nav class="nav-links">
+        <a href="#who-we-serve">Who We Serve</a>
+        <a href="#offer">Offer &amp; Pricing</a>
+        <a href="#proof">Credentials &amp; Assets</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://calendly.com/dr-bernard3030/meeting-with-dr-bernard" class="btn" target="_blank" rel="noopener">Book a Call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Veterinarian-Led B2B Outbound &amp; AI Engineering</span>
+        <h1>Predictable B2B Pipeline &amp; Non-Clinical AI Systems for Animal Health and AgTech.</h1>
+        <p>Generic outbound agencies burn your domain reputation with buzzwords skeptical veterinary buyers ignore. <strong>VetAI Forge</strong> combines a practicing veterinarian’s domain authority (DVM, M.Sc., PhD admitted) with deliverability-first outbound systems and AI engineering.</p>
+        <div class="cta-row">
+          <a href="https://calendly.com/dr-bernard3030/meeting-with-dr-bernard" class="btn" target="_blank" rel="noopener">Book a 15-Min Discovery Call</a>
+          <a href="#offer" class="btn btn-outline">View the $500 30-Day Pilot</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Who We Serve -->
+    <section id="who-we-serve">
+      <div class="container">
+        <h2>Built for Animal-Health Vendors—Not Generic Agencies</h2>
+        <p class="section-sub">We work strictly with B2B companies (11–200 staff) selling technical, clinical, or operational solutions into the veterinary and agricultural ecosystem across the US, UK, Canada, Australia, and New Zealand.</p>
+        <div class="grid grid-2">
+          <div class="card">
+            <h3>Core Focus (Who We Serve)</h3>
+            <ul>
+              <li><strong>Veterinary Diagnostics</strong> (lab equipment, imaging, assay platforms)</li>
+              <li><strong>Vet Healthtech &amp; SaaS</strong> (workflow, telehealth, practice software)</li>
+              <li><strong>Animal-Health Biotech &amp; Pharma</strong> (therapeutics, biologics, AMR tools)</li>
+              <li><strong>Precision Livestock &amp; AgTech</strong> (sensors, farm intelligence, nutrition tech)</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Clear Boundaries (Who We Exclude)</h3>
+            <ul>
+              <li><strong>No private vet clinics, hospitals, or practices</strong> for B2B outbound retainers.</li>
+              <li><strong>No generic blasts:</strong> plain-text, human-reviewed sequences targeting Founders, CEOs, VPs of Sales, and Heads of Growth/BD.</li>
+              <li><strong>Deliverability first:</strong> separate client-owned sending domains, zero open/click tracking pixels, strict opt-out enforcement.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Offer & Pricing -->
+    <section id="offer">
+      <div class="container">
+        <h2>Transparent Offer &amp; Pilot Terms</h2>
+        <p class="section-sub">No bloated retainers before proof. Start with a fixed, capped-risk 30-day pilot or a dedicated non-clinical AI audit.</p>
+        <div class="grid grid-3">
+          <div class="card">
+            <span class="tag">Founding Pilot</span>
+            <h3>30-Day Outbound Pilot</h3>
+            <div class="price">$500 <span style="font-size:0.9rem;font-weight:500;color:#475569;">upfront</span></div>
+            <ul>
+              <li>Verified ICP account list &amp; copy written by a veterinarian</li>
+              <li>Dedicated client-owned sending setup &amp; plain-text sequences</li>
+              <li><strong>Guarantee:</strong> Minimum 1 qualified call in 30 days, or we keep working at no extra fee for up to 30 additional days.</li>
+              <li>Governing law: client’s home state or country</li>
+            </ul>
+          </div>
+          <div class="card">
+            <span class="tag">Ongoing Growth</span>
+            <h3>Monthly Retainer</h3>
+            <div class="price">$2,000–$2,500<span style="font-size:0.9rem;font-weight:500;color:#475569;">/mo</span></div>
+            <ul>
+              <li>$1,500/month founding client rate (3-month minimum)</li>
+              <li>Continuous list verification, inbox triage, and copy iteration</li>
+              <li>Weekly per-domain deliverability &amp; bounce monitoring (&lt;2% ceiling)</li>
+              <li>Reply handling &amp; qualified call booking</li>
+            </ul>
+          </div>
+          <div class="card">
+            <span class="tag">Technical Advisory</span>
+            <h3>Non-Clinical AI Audit</h3>
+            <div class="price">$2,500 <span style="font-size:0.9rem;font-weight:500;color:#475569;">flat fee</span></div>
+            <ul>
+              <li>Built for AgTech &amp; clinical-AI firms needing DVM + AI review</li>
+              <li>Workflow, prompt, safety boundary &amp; data-pipeline evaluation</li>
+              <li>Strictly non-clinical for international clients</li>
+              <li>Actionable roadmap delivered in plain language</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proof & Credentials -->
+    <section id="proof">
+      <div class="container">
+        <h2>Verified Credentials &amp; Built Assets</h2>
+        <p class="section-sub">We do not invent case studies, testimonials, or fake logos. Judge VetAI Forge on verifiable academic credentials, published research, working AI products, and a custom 10-account sample list built for your company.</p>
+        <div class="grid grid-2">
+          <div class="card">
+            <h3>Academic &amp; Research Credentials</h3>
+            <ul>
+              <li><strong>DVM (2009)</strong> — University of Nigeria, Nsukka (UNN)</li>
+              <li><strong>M.Sc. Animal Health &amp; Production (2018)</strong> — UNN</li>
+              <li><strong>PhD Admitted</strong> — Ongoing academic progression</li>
+              <li><strong>Lecturer II &amp; HCIA-AI Role</strong> — Federal University Oye-Ekiti (FUOYE), Nigeria</li>
+              <li><strong>46 Google Scholar Citations</strong> across 6 indexed papers (swine helminths, gut health &amp; antibiotic alternatives, <em>Campylobacter</em> AMR)</li>
+              <li><strong>Field Survey:</strong> 9-farm poultry helminth prevalence survey (Ikole)</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Products &amp; AI Systems Built</h3>
+            <ul>
+              <li><strong>OneVetAI (incl. FarmGuard):</strong> One Health AI SaaS platform with telemedicine capabilities.</li>
+              <li><strong>FarmBot:</strong> Multilingual (English &amp; Igbo) farmer-facing diagnostic assistant.</li>
+              <li><strong>AcadaU:</strong> Free AI-powered educational web application.</li>
+              <li><strong>AMR Stewardship Advisor:</strong> AI project focused on antimicrobial stewardship (in development).</li>
+              <li><strong>Sample Process Proof:</strong> Ask for a free 10-account sample list tailored to your ICP before committing.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="social-links">
+          <a href="https://scholar.google.com/citations?user=aulJJ6AAAAAJ&hl=en" class="social-pill" target="_blank" rel="noopener">Google Scholar (46 Citations) ↗</a>
+          <a href="https://www.linkedin.com/in/bernard-sunday-nwabueze-3289b046/" class="social-pill" target="_blank" rel="noopener">LinkedIn Profile ↗</a>
+          <a href="https://github.com/Dr-Bernard" class="social-pill" target="_blank" rel="noopener">GitHub (Dr-Bernard) ↗</a>
+          <a href="https://web.facebook.com/nwankwo.sunday/" class="social-pill" target="_blank" rel="noopener">Facebook ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ & Objections -->
+    <section id="faq">
+      <div class="container">
+        <h2>Straight Answers to Common Questions</h2>
+        <p class="section-sub">Clear, transparent answers before you ever book a call.</p>
+
+        <details>
+          <summary>Where are you based?</summary>
+          <p>Nigeria (West Africa Time, UTC+1). I operate solo and remotely, scheduling discovery calls directly inside your US, UK, Canadian, Australian, or New Zealand working day.</p>
+        </details>
+
+        <details>
+          <summary>Do you have outbound case studies yet?</summary>
+          <p>Not yet for outbound; I am onboarding my first founding clients now, which is why the pilot is small and fixed at $500 upfront with a capped 30-day free extension guarantee. What I can show today is my veterinary and academic background, products I have built, and a custom 10-account sample list for your company.</p>
+        </details>
+
+        <details>
+          <summary>Is your outreach AI-written?</summary>
+          <p>I use AI for research and first drafts and I review everything before it is sent. Happy to talk on a call so you can judge the quality directly.</p>
+        </details>
+
+        <details>
+          <summary>Do you provide clinical veterinary advice to foreign companies?</summary>
+          <p>No. My clinical veterinary license is Nigeria-only. International clients receive strictly non-clinical services: B2B outbound acquisition, technical consulting, software, automation, and AI audits.</p>
+        </details>
+
+        <details>
+          <summary>How do I get started or request a sample 10-account list?</summary>
+          <p>Book a 15-minute discovery call using <a href="https://calendly.com/dr-bernard3030/meeting-with-dr-bernard" target="_blank" rel="noopener">my Calendly link</a>. Bring your target buyer and product—no pushy sales pitch, just a direct conversation about whether outbound fits your market.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 style="color:#ffffff;margin-bottom:8px;">VetAI Forge</h3>
+          <p>Veterinarian-led B2B outbound acquisition and non-clinical AI audits for animal health, veterinary diagnostics, and AgTech.</p>
+          <p style="margin-top:12px;">
+            <a href="https://calendly.com/dr-bernard3030/meeting-with-dr-bernard" target="_blank" rel="noopener">Book a Discovery Call on Calendly →</a>
+          </p>
+        </div>
+        <div>
+          <h3 style="color:#ffffff;margin-bottom:8px;">Serial Entrepreneur &amp; Founder</h3>
+          <p><strong>BERNARD Sunday DVM</strong><br />
+          Founder, VetAI Forge<br />
+          Director, Benjuli Hotels Nigeria Limited</p>
+          <p style="margin-top:8px;">Address: 1 Agu-Ben Close, Off Ochiagha street, Umusiome villa, Nkpor, Anambra State Nigeria. Postcode: 434102</p>
+        </div>
+      </div>
+      <div class="footer-legal">
+        &copy; 2026 VetAI Forge &middot; Clinical veterinary license is Nigeria-only; international engagements are strictly non-clinical.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
